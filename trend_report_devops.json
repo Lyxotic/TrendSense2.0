@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-11-28T06:17:12.910554",
+    "report_generated_time": "2026-11-29T05:36:30.443062",
     "niche": "Cloud Native & DevOps",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 30,
-                    "increase_pct": "-91.5%",
+                    "recent_commits": 28,
+                    "increase_pct": "-91.6%",
                     "score_contribution": 0
                 },
                 {
@@ -31,11 +31,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "The Genocide Case against Israel just became impossible to defend",
-                    "source": "Israelnationalnews.com"
+                    "title": "Is muskrat fur warm?",
+                    "source": "Lifesciencesworld.com"
                 },
                 {
-                    "title": "codex-desk 0.1.0a42",
+                    "title": "inference-engine 0.1.0a4",
                     "source": "Pypi.org"
                 }
             ]
