@@ -1,29 +1,90 @@
 {
-    "report_generated_time": "2026-11-30T06:08:20.907301",
+    "report_generated_time": "2026-12-01T14:14:44.019124",
     "niche": "Cloud Native & DevOps",
-    "final_score": 2.5,
-    "alert_status": "PRE_TREND_ALERT",
+    "final_score": 8.25,
+    "alert_status": "TRENDING_NOW",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "CES: A Validated, Reproducible, and Scalable Simulator for the Edge-Cloud Continuum",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2611.41387v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
+                    "link": "https://arxiv.org/pdf/2611.39728v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation",
+                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
+                    "link": "https://arxiv.org/pdf/2611.38743v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal Association",
+                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
+                    "link": "https://arxiv.org/pdf/2611.36899v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Composing Updates in Time and Space",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2611.36631v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2611.36441v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Context-Aware Trust Management for Autonomous Networks: A Modular Framework toward 6G",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2611.36221v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Data-Augmented State-Space Modelling for Fertiliser-Aware Decision Support in Precision Agricultural Automation",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2611.35357v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "When Online Adaptation of Resilience Policies Hurts: Safe Exploration and Measurement Pitfalls in Resilience4j",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2611.32015v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Toward Database-Native Genomics: A Vision for Declarative Genomic Analysis",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2611.31893v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
-            "normalized_score": 0.0,
+            "normalized_score": 5.0,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 28,
-                    "increase_pct": "-91.3%",
+                    "recent_commits": 27,
+                    "increase_pct": "-81.5%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 23,
-                    "increase_pct": "-48.9%",
-                    "score_contribution": 0
+                    "recent_commits": 32,
+                    "increase_pct": "433.3%",
+                    "score_contribution": 10.0
                 }
             ]
         },
@@ -31,11 +92,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "multisig added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "T LOunge for November 30th 2026",
+                    "source": "tomandlorenzo.com"
                 },
                 {
-                    "title": "mcp-cage 0.4.3.post15",
+                    "title": "audial-live added to PyPI",
                     "source": "Pypi.org"
                 }
             ]
