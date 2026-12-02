@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-01T14:13:48.104530",
+    "report_generated_time": "2026-12-02T20:01:48.145618",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.75,
+    "final_score": 2.89,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.7,
+            "normalized_score": 1.12,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 35,
-                    "increase_pct": "-42.6%",
+                    "recent_commits": 29,
+                    "increase_pct": "-56.1%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 394,
-                    "increase_pct": "42.2%",
-                    "score_contribution": 2.11
+                    "recent_commits": 422,
+                    "increase_pct": "67.5%",
+                    "score_contribution": 3.37
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Google to roll out SMS verification to resolve automated account locks | TechCrunch",
-                    "source": "TechCrunch"
+                    "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev",
+                    "source": "Search Engine Journal"
                 },
                 {
-                    "title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
-                    "source": "The Verge"
+                    "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+                    "source": "Wired"
                 }
             ]
         }

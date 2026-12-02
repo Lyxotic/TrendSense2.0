@@ -1,90 +1,29 @@
 {
-    "report_generated_time": "2026-12-01T14:14:44.019124",
+    "report_generated_time": "2026-12-02T20:03:31.028286",
     "niche": "Cloud Native & DevOps",
-    "final_score": 8.25,
-    "alert_status": "TRENDING_NOW",
+    "final_score": 3.72,
+    "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "CES: A Validated, Reproducible, and Scalable Simulator for the Edge-Cloud Continuum",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.41387v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
-                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
-                    "link": "https://arxiv.org/pdf/2611.39728v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation",
-                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
-                    "link": "https://arxiv.org/pdf/2611.38743v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal Association",
-                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
-                    "link": "https://arxiv.org/pdf/2611.36899v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Composing Updates in Time and Space",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.36631v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.36441v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Context-Aware Trust Management for Autonomous Networks: A Modular Framework toward 6G",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.36221v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Data-Augmented State-Space Modelling for Fertiliser-Aware Decision Support in Precision Agricultural Automation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.35357v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "When Online Adaptation of Resilience Policies Hurts: Safe Exploration and Measurement Pitfalls in Resilience4j",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.32015v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Toward Database-Native Genomics: A Vision for Declarative Genomic Analysis",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.31893v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 5.0,
+            "normalized_score": 3.5,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 27,
-                    "increase_pct": "-81.5%",
+                    "recent_commits": 11,
+                    "increase_pct": "-91.3%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 32,
-                    "increase_pct": "433.3%",
-                    "score_contribution": 10.0
+                    "recent_commits": 24,
+                    "increase_pct": "140.0%",
+                    "score_contribution": 7.0
                 }
             ]
         },
@@ -92,11 +31,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "T LOunge for November 30th 2026",
-                    "source": "tomandlorenzo.com"
+                    "title": "Brendan Sorsby Earns Big Opportunity as He Pursues NFL in 2027",
+                    "source": "Heavy.com"
                 },
                 {
-                    "title": "audial-live added to PyPI",
+                    "title": "patchpal 1.0.2",
                     "source": "Pypi.org"
                 }
             ]
