@@ -1,84 +1,23 @@
 {
-    "report_generated_time": "2026-12-03T23:43:28.530052",
+    "report_generated_time": "2026-12-04T12:56:59.939355",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 6.73,
+    "final_score": 3.19,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.04147v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "A Post-Centric Authenticity Verification System for Countering Misinformation on Social Media",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03561v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Decentralized in design, concentrated in operation: Why a blockchain-based data marketplace did not become a sustained market",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03030v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.02245v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.02549v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "When Should a Delegated Wallet Send Its Second Payment? Measuring EIP-7702 In-Flight Limits Across Ethereum Clients",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.00641v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.41303v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Does Delegation Deliver? Identifying Challenges in Proof of Stake with Delegation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.39871v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.38890v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.38874v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 0.66,
+            "normalized_score": 1.96,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 24,
-                    "increase_pct": "26.3%",
-                    "score_contribution": 1.32
+                    "recent_commits": 25,
+                    "increase_pct": "78.6%",
+                    "score_contribution": 3.93
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -92,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "velirapay 0.2.12",
-                    "source": "Pypi.org"
+                    "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto \u2014 Live Updates - WSJ",
+                    "source": "Slashdot.org"
                 },
                 {
-                    "title": "Ripple\u2019s $139 million RLUSD move raises a bigger question about demand for XRP",
-                    "source": "CryptoSlate"
+                    "title": "FedNow Service Goes Cross-Border, but Only the US Leg Settles Instantly",
+                    "source": "Dcforecasts.com"
                 }
             ]
         }

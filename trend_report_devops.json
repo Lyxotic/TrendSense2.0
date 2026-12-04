@@ -1,90 +1,29 @@
 {
-    "report_generated_time": "2026-12-03T23:43:34.036743",
+    "report_generated_time": "2026-12-04T12:57:04.018088",
     "niche": "Cloud Native & DevOps",
-    "final_score": 7.52,
-    "alert_status": "TRENDING_NOW",
+    "final_score": 2.54,
+    "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.01011v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.00752v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Modernizing a Legacy University Course Platform: A Policy-Driven Self-Hosted Architecture",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.00231v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "CES: A Validated, Reproducible, and Scalable Simulator for the Edge-Cloud Continuum",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.41387v2",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
-                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
-                    "link": "https://arxiv.org/pdf/2611.39728v2",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation",
-                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
-                    "link": "https://arxiv.org/pdf/2611.38743v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal Association",
-                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
-                    "link": "https://arxiv.org/pdf/2611.36899v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Composing Updates in Time and Space",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.36631v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.36441v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Context-Aware Trust Management for Autonomous Networks: A Modular Framework toward 6G",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2611.36221v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 2.92,
+            "normalized_score": 0.12,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 8,
-                    "increase_pct": "-90.8%",
+                    "recent_commits": 9,
+                    "increase_pct": "-87.5%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 26,
-                    "increase_pct": "116.7%",
-                    "score_contribution": 5.83
+                    "recent_commits": 22,
+                    "increase_pct": "4.8%",
+                    "score_contribution": 0.24
                 }
             ]
         },
@@ -92,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "probe-research 0.730.0",
+                    "title": "juart-cli added to PyPI",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "Hawaii Five-0 Actor Chi McBride Dead at 65",
-                    "source": "Eonline.com"
+                    "title": "I\u2019m the author of this\u2026",
+                    "source": "Wordpress.org"
                 }
             ]
         }

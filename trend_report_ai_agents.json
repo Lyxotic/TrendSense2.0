@@ -1,78 +1,17 @@
 {
-    "report_generated_time": "2026-12-03T23:43:19.725468",
+    "report_generated_time": "2026-12-04T12:55:50.460539",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 7.01,
-    "alert_status": "TRENDING_NOW",
+    "final_score": 2.99,
+    "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Evidence and Trends in AI Monitorability",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03862v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03700v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03603v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03566v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03456v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03431v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Agentic Discovery of Mechanical Metamaterials via Symmetry-aware Spline Representations",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.03403v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
-                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
-                    "link": "https://arxiv.org/pdf/2612.03298v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Certify the decision, not the outcome: Bayesian experimental design on search graphs",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.02877v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.02770v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 1.44,
+            "normalized_score": 1.39,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -82,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 37,
-                    "increase_pct": "-15.9%",
+                    "recent_commits": 41,
+                    "increase_pct": "0.0%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 476,
-                    "increase_pct": "86.7%",
-                    "score_contribution": 4.33
+                    "recent_commits": 503,
+                    "increase_pct": "83.6%",
+                    "score_contribution": 4.18
                 }
             ]
         },
@@ -98,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Amazon Pulls AI Toy Listings Over Safety Concerns",
-                    "source": "CNET"
+                    "title": "Accenture, Jio to form new company with USD 480 mn investment for AI-led autonomous offerings",
+                    "source": "People Matters"
                 },
                 {
-                    "title": "5 fast, low-cost fixes Hannah can deliver in a year",
-                    "source": "Free Malaysia Today"
+                    "title": "JustTeam tops 1,700 teams to win the largest quantum coding championship",
+                    "source": "The Next Web"
                 }
             ]
         }
