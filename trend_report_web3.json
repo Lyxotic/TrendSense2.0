@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-04T12:56:59.939355",
+    "report_generated_time": "2026-12-05T05:58:37.854782",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 3.19,
+    "final_score": 3.69,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 1.96,
+            "normalized_score": 3.39,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 25,
-                    "increase_pct": "78.6%",
-                    "score_contribution": 3.93
+                    "recent_commits": 33,
+                    "increase_pct": "135.7%",
+                    "score_contribution": 6.79
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto \u2014 Live Updates - WSJ",
-                    "source": "Slashdot.org"
+                    "title": "Directorii din domeniul crypto admit c\u0103 inteligen\u021ba artificial\u0103 \u201ca devenit un risc existen\u021bial\u201d pentru acesta. Joi, dup\u0103 ce marile companii tehnologice au transmis un avertisment global privind riscurile iminente ale spargerii codurilor de criptare, Bitcoin \u0219i cele mai importante cryptomonede s-au pr\u0103bu\u0219it, de teama c\u0103 portofelele digitale, care atest\u0103 de\u021binerea acestora, pot fi sparte.",
+                    "source": "Biziday.ro"
                 },
                 {
-                    "title": "FedNow Service Goes Cross-Border, but Only the US Leg Settles Instantly",
-                    "source": "Dcforecasts.com"
+                    "title": "atlas-master 1.0.20261204",
+                    "source": "Pypi.org"
                 }
             ]
         }

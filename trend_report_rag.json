@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-04T12:56:26.135932",
+    "report_generated_time": "2026-12-05T05:58:34.717503",
     "niche": "RAG & Vector Databases",
-    "final_score": 3.7,
+    "final_score": 3.92,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 3.43,
+            "normalized_score": 4.07,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 36,
-                    "increase_pct": "5.9%",
-                    "score_contribution": 0.29
+                    "recent_commits": 49,
+                    "increase_pct": "44.1%",
+                    "score_contribution": 2.21
                 },
                 {
                     "repo_name": "qdrant/qdrant",
@@ -27,8 +27,8 @@
                 },
                 {
                     "repo_name": "chroma-core/chroma",
-                    "recent_commits": 1,
-                    "increase_pct": "0.0%",
+                    "recent_commits": 0,
+                    "increase_pct": "-100.0%",
                     "score_contribution": 0
                 }
             ]
@@ -37,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "langchain-agentx-stream-ui-backend 1.0.2",
+                    "title": "openrag 0.8.2.dev15",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "arc-runner added to PyPI",
+                    "title": "proprioceptive-confidence 0.3.0",
                     "source": "Pypi.org"
                 }
             ]

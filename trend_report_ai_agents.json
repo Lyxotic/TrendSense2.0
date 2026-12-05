@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-04T12:55:50.460539",
+    "report_generated_time": "2026-12-05T05:58:14.725107",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.99,
+    "final_score": 2.93,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 1.39,
+            "normalized_score": 1.23,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 41,
-                    "increase_pct": "0.0%",
-                    "score_contribution": 0
+                    "recent_commits": 45,
+                    "increase_pct": "36.4%",
+                    "score_contribution": 1.82
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 503,
-                    "increase_pct": "83.6%",
-                    "score_contribution": 4.18
+                    "recent_commits": 474,
+                    "increase_pct": "37.4%",
+                    "score_contribution": 1.87
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Accenture, Jio to form new company with USD 480 mn investment for AI-led autonomous offerings",
-                    "source": "People Matters"
+                    "title": "Introduction | Hacker Laws",
+                    "source": "Hackerlaws.dev"
                 },
                 {
-                    "title": "JustTeam tops 1,700 teams to win the largest quantum coding championship",
-                    "source": "The Next Web"
+                    "title": "?Rewrite this as a new ordinance?: Inside the ChatGPT transcripts of a city manager",
+                    "source": "Transformernews.ai"
                 }
             ]
         }
