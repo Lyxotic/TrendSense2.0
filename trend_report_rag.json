@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-05T05:58:34.717503",
+    "report_generated_time": "2026-12-06T05:48:02.954498",
     "niche": "RAG & Vector Databases",
-    "final_score": 3.92,
+    "final_score": 3.81,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 4.07,
+            "normalized_score": 3.74,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 49,
-                    "increase_pct": "44.1%",
-                    "score_contribution": 2.21
+                    "recent_commits": 46,
+                    "increase_pct": "24.3%",
+                    "score_contribution": 1.22
                 },
                 {
                     "repo_name": "qdrant/qdrant",
@@ -37,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "openrag 0.8.2.dev15",
+                    "title": "langchain-agentx-python 2.6.5",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "proprioceptive-confidence 0.3.0",
+                    "title": "openrag 0.8.2.dev16",
                     "source": "Pypi.org"
                 }
             ]

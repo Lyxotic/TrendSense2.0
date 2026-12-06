@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-05T05:58:37.854782",
+    "report_generated_time": "2026-12-06T05:48:21.648375",
     "niche": "Web3 & Decentralized Infrastructure",
     "final_score": 3.69,
     "alert_status": "PRE_TREND_ALERT",
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Directorii din domeniul crypto admit c\u0103 inteligen\u021ba artificial\u0103 \u201ca devenit un risc existen\u021bial\u201d pentru acesta. Joi, dup\u0103 ce marile companii tehnologice au transmis un avertisment global privind riscurile iminente ale spargerii codurilor de criptare, Bitcoin \u0219i cele mai importante cryptomonede s-au pr\u0103bu\u0219it, de teama c\u0103 portofelele digitale, care atest\u0103 de\u021binerea acestora, pot fi sparte.",
-                    "source": "Biziday.ro"
+                    "title": "In the wreckage of crypto, a warning for Wall Street\u2019s tech boom",
+                    "source": "Economictimes.com"
                 },
                 {
-                    "title": "atlas-master 1.0.20261204",
-                    "source": "Pypi.org"
+                    "title": "23-hour-per-day stock trading starts tomorrow",
+                    "source": "Biztoc.com"
                 }
             ]
         }

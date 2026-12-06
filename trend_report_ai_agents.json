@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-05T05:58:14.725107",
+    "report_generated_time": "2026-12-06T05:47:28.498089",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.93,
+    "final_score": 2.89,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 1.23,
+            "normalized_score": 1.11,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -27,9 +27,9 @@
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 474,
-                    "increase_pct": "37.4%",
-                    "score_contribution": 1.87
+                    "recent_commits": 464,
+                    "increase_pct": "30.0%",
+                    "score_contribution": 1.5
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Introduction | Hacker Laws",
-                    "source": "Hackerlaws.dev"
+                    "title": "ethical-foss/ai-free-foss-alternatives: Alternatives to FOSS projects choosing to use and/or support LLMs/AI, as well as tips for requesting better policies or forking. - Codeberg.org",
+                    "source": "Codeberg.org"
                 },
                 {
-                    "title": "?Rewrite this as a new ordinance?: Inside the ChatGPT transcripts of a city manager",
-                    "source": "Transformernews.ai"
+                    "title": "Proof-Oriented Programming in Verus vs.\u00a0Lean",
+                    "source": "Willcrichton.net"
                 }
             ]
         }

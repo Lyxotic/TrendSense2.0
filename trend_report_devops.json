@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-05T05:59:11.090367",
+    "report_generated_time": "2026-12-06T05:48:55.140810",
     "niche": "Cloud Native & DevOps",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 15,
-                    "increase_pct": "-57.1%",
+                    "recent_commits": 22,
+                    "increase_pct": "-31.2%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "nex-smt added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "Friday Links #48: JavaScript Releases, AI and Dev Tools",
+                    "source": "Substack.com"
                 },
                 {
-                    "title": "NitroUI: native iOS and Android apps with React",
-                    "source": "Nitro-ui.com"
+                    "title": "mxhm11cr/WSM: \u5728 Windows \u684c\u9762\u4e0a\u8fd0\u884c macOS \u5e94\u7528\u7a0b\u5e8f\uff0c\u652f\u6301\u540e\u53f0\u8fd0\u884c\u65f6\u548c\u96c6\u6210\u5e94\u7528\u7a0b\u5e8f\u7a97\u53e3\u3002",
+                    "source": "Github.com"
                 }
             ]
         }
