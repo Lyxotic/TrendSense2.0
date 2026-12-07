@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-06T05:48:21.648375",
+    "report_generated_time": "2026-12-07T06:10:08.701805",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 3.69,
+    "final_score": 4.03,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 3.39,
+            "normalized_score": 4.38,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
                     "recent_commits": 33,
-                    "increase_pct": "135.7%",
-                    "score_contribution": 6.79
+                    "increase_pct": "175.0%",
+                    "score_contribution": 8.75
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "In the wreckage of crypto, a warning for Wall Street\u2019s tech boom",
-                    "source": "Economictimes.com"
+                    "title": "TST Images: Kings defeat Mammoth, 4-1, at Crypto.com Arena",
+                    "source": "Thesportingtribune.com"
                 },
                 {
-                    "title": "23-hour-per-day stock trading starts tomorrow",
-                    "source": "Biztoc.com"
+                    "title": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
+                    "source": "Naturalnews.com"
                 }
             ]
         }
