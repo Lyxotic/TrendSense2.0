@@ -1,17 +1,78 @@
 {
-    "report_generated_time": "2026-12-07T06:09:39.742314",
+    "report_generated_time": "2026-12-08T09:47:34.609264",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.61,
+    "final_score": 6.59,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11607v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11587v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11555v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
+                    "summary": "Focuses on 'Chain-of-Thought' for agents, allowing them to plan their actions and self-correct errors before responding.",
+                    "link": "https://arxiv.org/pdf/2612.11549v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11517v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
+                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
+                    "link": "https://arxiv.org/pdf/2612.11426v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Terminal-Bench-Science: A Task-Level Analysis",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11203v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11150v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11046v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.10955v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
-            "normalized_score": 0.32,
+            "normalized_score": 0.25,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +82,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 35,
-                    "increase_pct": "-12.5%",
+                    "recent_commits": 37,
+                    "increase_pct": "0.0%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
                     "recent_commits": 448,
-                    "increase_pct": "19.1%",
-                    "score_contribution": 0.96
+                    "increase_pct": "14.9%",
+                    "score_contribution": 0.74
                 }
             ]
         },
@@ -37,12 +98,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-                    "source": "CNBC"
+                    "title": "End of the crypto era? The blow that crushed bitcoin - and boosted cybersecurity stocks",
+                    "source": "The Jerusalem Post"
                 },
                 {
-                    "title": "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?",
-                    "source": "CNBC"
+                    "title": "Fortescue a step closer to building outback data centre",
+                    "source": "ABC News (AU)"
                 }
             ]
         }

@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-07T06:09:50.014427",
+    "report_generated_time": "2026-12-08T09:47:46.307874",
     "niche": "RAG & Vector Databases",
-    "final_score": 7.84,
+    "final_score": 8.83,
     "alert_status": "TRENDING_NOW",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -10,80 +10,80 @@
             "normalized_score": 10,
             "data": [
                 {
-                    "title": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
+                    "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07772v1",
+                    "link": "https://arxiv.org/pdf/2612.11526v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+                    "title": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07423v1",
+                    "link": "https://arxiv.org/pdf/2612.10638v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07324v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.06892v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering Programs",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.06646v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+                    "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
                     "summary": "Focuses on 'Chain-of-Thought' for agents, allowing them to plan their actions and self-correct errors before responding.",
-                    "link": "https://arxiv.org/pdf/2612.06456v1",
+                    "link": "https://arxiv.org/pdf/2612.10481v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+                    "title": "PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.06141v1",
+                    "link": "https://arxiv.org/pdf/2612.10478v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation",
+                    "title": "EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.05878v1",
+                    "link": "https://arxiv.org/pdf/2612.09422v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+                    "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.05509v1",
+                    "link": "https://arxiv.org/pdf/2612.09200v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "Generation of Cryptography Algorithms Using AI Agents",
+                    "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.05468v1",
+                    "link": "https://arxiv.org/pdf/2612.09085v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "SARA: Spatially-Aware Relation Alignment with Dynamic Scope Control for Retrieval-Augmented Medical Vision-Language Models",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.09014v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.08589v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.08561v1",
                     "published": "Last 7 Days"
                 }
             ]
         },
         "developer": {
-            "normalized_score": 3.82,
+            "normalized_score": 6.67,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 49,
-                    "increase_pct": "28.9%",
-                    "score_contribution": 1.45
+                    "recent_commits": 61,
+                    "increase_pct": "238.9%",
+                    "score_contribution": 10.0
                 },
                 {
                     "repo_name": "qdrant/qdrant",
-                    "recent_commits": 132,
-                    "increase_pct": "13200.0%",
+                    "recent_commits": 134,
+                    "increase_pct": "13400.0%",
                     "score_contribution": 10.0
                 },
                 {
@@ -98,11 +98,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "retrivellum added to PyPI",
+                    "title": "langchain-shinapi 0.1.4",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "langchain-agentx-stream-ui-backend 1.0.8",
+                    "title": "pm-skills 0.61.0",
                     "source": "Pypi.org"
                 }
             ]

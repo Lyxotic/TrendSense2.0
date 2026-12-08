@@ -1,23 +1,84 @@
 {
-    "report_generated_time": "2026-12-07T06:10:08.701805",
+    "report_generated_time": "2026-12-08T09:47:56.106501",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 4.03,
-    "alert_status": "PRE_TREND_ALERT",
+    "final_score": 7.21,
+    "alert_status": "TRENDING_NOW",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "An Economic Model of Consensus on Distributed Ledgers",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.11166v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.10624v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Short Signature-Free Transactions in Byzantine Consensus",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.07696v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.07467v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "PeptAI, an agent architecture for human-directed peptide research",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.10764v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.06898v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.06675v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "DIDBridge: Dynamic and Verifiable Cross-Chain Identity Governance",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.05454v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.05445v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.04147v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
-            "normalized_score": 4.38,
+            "normalized_score": 2.03,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 33,
-                    "increase_pct": "175.0%",
-                    "score_contribution": 8.75
+                    "recent_commits": 29,
+                    "increase_pct": "81.2%",
+                    "score_contribution": 4.06
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -31,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "TST Images: Kings defeat Mammoth, 4-1, at Crypto.com Arena",
-                    "source": "Thesportingtribune.com"
+                    "title": "vad-rdt-crypto 0.2.0",
+                    "source": "Pypi.org"
                 },
                 {
-                    "title": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
-                    "source": "Naturalnews.com"
+                    "title": "vad-rdt-crypto added to PyPI",
+                    "source": "Pypi.org"
                 }
             ]
         }
