@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-08T09:47:34.609264",
+    "report_generated_time": "2026-12-09T09:36:52.964498",
     "niche": "AI Agents & Multi-Agent Systems",
     "final_score": 6.59,
     "alert_status": "PRE_TREND_ALERT",
@@ -10,69 +10,69 @@
             "normalized_score": 10,
             "data": [
                 {
-                    "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+                    "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11607v1",
+                    "link": "https://arxiv.org/pdf/2612.13520v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays",
+                    "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11587v1",
+                    "link": "https://arxiv.org/pdf/2612.13458v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication",
+                    "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11555v1",
+                    "link": "https://arxiv.org/pdf/2612.13308v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
-                    "summary": "Focuses on 'Chain-of-Thought' for agents, allowing them to plan their actions and self-correct errors before responding.",
-                    "link": "https://arxiv.org/pdf/2612.11549v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
+                    "title": "Distributed Control Barrier Functions with Feasibility-Preserving Adaptive Allocation",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11517v1",
+                    "link": "https://arxiv.org/pdf/2612.13203v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
-                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
-                    "link": "https://arxiv.org/pdf/2612.11426v1",
+                    "title": "Containing error propagation across quantum algorithm papers: from rebuilding proofs to formalization",
+                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
+                    "link": "https://arxiv.org/pdf/2612.13173v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "Terminal-Bench-Science: A Task-Level Analysis",
+                    "title": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11203v1",
+                    "link": "https://arxiv.org/pdf/2612.13140v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
+                    "title": "Auto-Evolved Kits for Nucleic Acid Design",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11150v1",
+                    "link": "https://arxiv.org/pdf/2612.13014v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs",
+                    "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11046v1",
+                    "link": "https://arxiv.org/pdf/2612.12957v1",
                     "published": "Last 7 Days"
                 },
                 {
-                    "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+                    "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.10955v1",
+                    "link": "https://arxiv.org/pdf/2612.12909v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "ASGM: Agent System G\u00f6del Machine",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.12732v1",
                     "published": "Last 7 Days"
                 }
             ]
         },
         "developer": {
-            "normalized_score": 0.25,
+            "normalized_score": 0.24,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -82,15 +82,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 37,
-                    "increase_pct": "0.0%",
+                    "recent_commits": 33,
+                    "increase_pct": "-2.9%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 448,
-                    "increase_pct": "14.9%",
-                    "score_contribution": 0.74
+                    "recent_commits": 461,
+                    "increase_pct": "14.7%",
+                    "score_contribution": 0.73
                 }
             ]
         },
@@ -98,12 +98,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "End of the crypto era? The blow that crushed bitcoin - and boosted cybersecurity stocks",
-                    "source": "The Jerusalem Post"
+                    "title": "Bill Gates Says Slowing AI Might Be Wise, Warns of Cyberattacks at a Level Never Seen in History as Risks Grow",
+                    "source": "Ibtimes.com.au"
                 },
                 {
-                    "title": "Fortescue a step closer to building outback data centre",
-                    "source": "ABC News (AU)"
+                    "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+                    "source": "InfoQ.com"
                 }
             ]
         }

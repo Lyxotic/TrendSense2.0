@@ -1,89 +1,28 @@
 {
-    "report_generated_time": "2026-12-08T09:48:09.011009",
+    "report_generated_time": "2026-12-09T09:38:19.890675",
     "niche": "Cloud Native & DevOps",
-    "final_score": 6.62,
+    "final_score": 3.94,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Measuring Directed Documentation Structure with Normalized Magnetic Spectra",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11515v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11377v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11230v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads on Kubernetes",
-                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
-                    "link": "https://arxiv.org/pdf/2612.08643v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "urgap - unified resource governance and data provenance",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07439v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07373v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "ONE-MS-1: A Micro-Services Based Network Traffic Dataset",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07368v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07307v2",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.06748v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "XBOM-based Cross-Layer Context Discovery for Cloud Continuum Security",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.05880v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 0.34,
+            "normalized_score": 4.12,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 33,
-                    "increase_pct": "13.8%",
-                    "score_contribution": 0.69
+                    "recent_commits": 53,
+                    "increase_pct": "165.0%",
+                    "score_contribution": 8.25
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 14,
-                    "increase_pct": "-56.2%",
+                    "recent_commits": 24,
+                    "increase_pct": "-11.1%",
                     "score_contribution": 0
                 }
             ]
@@ -92,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Bailey: UK's first digital bond could be issued in early 2027",
-                    "source": "Biztoc.com"
+                    "title": "pytest-leela 0.25.1",
+                    "source": "Pypi.org"
                 },
                 {
-                    "title": "Show HN: Volang \u2013 a language for back end services written by AI agents",
-                    "source": "Github.com"
+                    "title": "England's highest nature reserve is beginning its largest peatland restoration project; a damaged landscape nearly the size of a famous lake is being revived by blocking drainage and replanting peat-forming vegetation",
+                    "source": "The Times of India"
                 }
             ]
         }

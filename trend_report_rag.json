@@ -1,90 +1,29 @@
 {
-    "report_generated_time": "2026-12-08T09:47:46.307874",
+    "report_generated_time": "2026-12-09T09:37:13.132881",
     "niche": "RAG & Vector Databases",
-    "final_score": 8.83,
-    "alert_status": "TRENDING_NOW",
+    "final_score": 3.64,
+    "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11526v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.10638v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
-                    "summary": "Focuses on 'Chain-of-Thought' for agents, allowing them to plan their actions and self-correct errors before responding.",
-                    "link": "https://arxiv.org/pdf/2612.10481v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.10478v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.09422v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.09200v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.09085v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "SARA: Spatially-Aware Relation Alignment with Dynamic Scope Control for Retrieval-Augmented Medical Vision-Language Models",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.09014v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.08589v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.08561v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 6.67,
+            "normalized_score": 3.25,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 61,
-                    "increase_pct": "238.9%",
-                    "score_contribution": 10.0
+                    "recent_commits": 62,
+                    "increase_pct": "195.2%",
+                    "score_contribution": 9.76
                 },
                 {
                     "repo_name": "qdrant/qdrant",
-                    "recent_commits": 134,
-                    "increase_pct": "13400.0%",
-                    "score_contribution": 10.0
+                    "recent_commits": 2,
+                    "increase_pct": "-98.5%",
+                    "score_contribution": 0
                 },
                 {
                     "repo_name": "chroma-core/chroma",
@@ -98,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "langchain-shinapi 0.1.4",
+                    "title": "langchain-atomicmail 0.3.37",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "pm-skills 0.61.0",
+                    "title": "claris added to PyPI",
                     "source": "Pypi.org"
                 }
             ]

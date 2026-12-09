@@ -1,84 +1,23 @@
 {
-    "report_generated_time": "2026-12-08T09:47:56.106501",
+    "report_generated_time": "2026-12-09T09:37:46.441149",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 7.21,
-    "alert_status": "TRENDING_NOW",
+    "final_score": 2.94,
+    "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "An Economic Model of Consensus on Distributed Ledgers",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.11166v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.10624v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Short Signature-Free Transactions in Byzantine Consensus",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07696v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.07467v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "PeptAI, an agent architecture for human-directed peptide research",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.10764v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.06898v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.06675v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "DIDBridge: Dynamic and Verifiable Cross-Chain Identity Governance",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.05454v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.05445v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.04147v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 2.03,
+            "normalized_score": 1.25,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 29,
-                    "increase_pct": "81.2%",
-                    "score_contribution": 4.06
+                    "recent_commits": 24,
+                    "increase_pct": "50.0%",
+                    "score_contribution": 2.5
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -92,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "vad-rdt-crypto 0.2.0",
-                    "source": "Pypi.org"
+                    "title": "How America became a grifter's paradise",
+                    "source": "Business Insider"
                 },
                 {
-                    "title": "vad-rdt-crypto added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "Paranoid traders are moving away from Bitcoin now that AI is in the picture\u2014here's why",
+                    "source": "Livemint"
                 }
             ]
         }
