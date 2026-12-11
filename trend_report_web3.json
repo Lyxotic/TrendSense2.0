@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-10T12:58:19.023687",
+    "report_generated_time": "2026-12-11T13:39:48.658943",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 2.66,
+    "final_score": 2.57,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.45,
+            "normalized_score": 0.19,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 26,
-                    "increase_pct": "18.2%",
-                    "score_contribution": 0.91
+                    "recent_commits": 28,
+                    "increase_pct": "7.7%",
+                    "score_contribution": 0.38
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027",
-                    "source": "newsBTC"
+                    "title": "OJK strengthens cross-border cooperation to combat financial fraud",
+                    "source": "Antaranews.com"
                 },
                 {
-                    "title": "North Korea Turns to Crowdfunding for Warship Construction Program",
-                    "source": "Military.com"
+                    "title": "Coinbase, Ripple Join Quantum Fight, but Bitcoin's Fix Could Stretch Beyond 2027",
+                    "source": "Biztoc.com"
                 }
             ]
         }
