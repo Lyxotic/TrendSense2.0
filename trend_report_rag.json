@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-11T13:39:29.400035",
+    "report_generated_time": "2026-12-12T13:39:44.296018",
     "niche": "RAG & Vector Databases",
-    "final_score": 2.89,
+    "final_score": 2.61,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 1.11,
+            "normalized_score": 0.31,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 60,
-                    "increase_pct": "66.7%",
-                    "score_contribution": 3.33
+                    "recent_commits": 58,
+                    "increase_pct": "18.4%",
+                    "score_contribution": 0.92
                 },
                 {
                     "repo_name": "qdrant/qdrant",
@@ -28,7 +28,7 @@
                 {
                     "repo_name": "chroma-core/chroma",
                     "recent_commits": 0,
-                    "increase_pct": "-100.0%",
+                    "increase_pct": "0.0%",
                     "score_contribution": 0
                 }
             ]
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "langchain-agentx-stream-ui-backend 1.1.5",
+                    "title": "langchain-agentx-stream-ui-backend 1.1.8",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "Show HN: Isora \u2013 Python resolver that explains, repairs, and isolates conflicts",
-                    "source": "Github.com"
+                    "title": "What is query fan-out? A marketer's guide to how AI search picks sources",
+                    "source": "Hubspot.com"
                 }
             ]
         }

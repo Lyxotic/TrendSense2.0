@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-11T13:40:08.232377",
+    "report_generated_time": "2026-12-12T13:40:36.816033",
     "niche": "Cloud Native & DevOps",
-    "final_score": 4.6,
+    "final_score": 4.02,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 6.0,
+            "normalized_score": 4.33,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 50,
-                    "increase_pct": "400.0%",
-                    "score_contribution": 10.0
+                    "recent_commits": 42,
+                    "increase_pct": "133.3%",
+                    "score_contribution": 6.67
                 },
                 {
                     "repo_name": "docker/compose",
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "TAIL Is A Free Browser-Based Sampler With 16 Pads & Step Sequencer",
-                    "source": "Synthtopia.com"
+                    "title": "Windows Central Podcast: What's next for Windows in 2027?",
+                    "source": "Windows Central"
                 },
                 {
-                    "title": "Show HN: Isora \u2013 Python resolver that explains, repairs, and isolates conflicts",
-                    "source": "Github.com"
+                    "title": "Leading Self-Hosted Password Managers for Business",
+                    "source": "Cloudtweaks.com"
                 }
             ]
         }
