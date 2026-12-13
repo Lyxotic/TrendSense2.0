@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-12T13:40:17.695539",
+    "report_generated_time": "2026-12-13T11:39:44.182728",
     "niche": "Web3 & Decentralized Infrastructure",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 22,
-                    "increase_pct": "-33.3%",
+                    "recent_commits": 23,
+                    "increase_pct": "-30.3%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
-                    "source": "Business Standard"
+                    "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
+                    "source": "CryptoSlate"
                 },
                 {
-                    "title": "Morning Minute: Crypto\u2019s Race to Post-Quantum Accelerates",
-                    "source": "Decrypt"
+                    "title": "Arthur Hayes Doubles Altcoin Risk After Fed Unveils $10B Purchase Plan",
+                    "source": "Bitcoinfoundation.org"
                 }
             ]
         }

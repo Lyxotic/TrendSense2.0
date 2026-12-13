@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-12T13:39:24.401658",
+    "report_generated_time": "2026-12-13T11:39:06.173109",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.5,
+    "final_score": 2.57,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.0,
+            "normalized_score": 0.21,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -22,14 +22,14 @@
                 {
                     "repo_name": "crewAIInc/crewAI",
                     "recent_commits": 43,
-                    "increase_pct": "-4.4%",
-                    "score_contribution": 0
+                    "increase_pct": "4.9%",
+                    "score_contribution": 0.24
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 470,
-                    "increase_pct": "-0.8%",
-                    "score_contribution": 0
+                    "recent_commits": 497,
+                    "increase_pct": "7.8%",
+                    "score_contribution": 0.39
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Windows Central Podcast: What's next for Windows in 2027?",
-                    "source": "Windows Central"
+                    "title": "JD Vance calls UK NHS one of world\u2019s worst healthcare systems, says patients are \u2018miserable\u2019",
+                    "source": "The Times of India"
                 },
                 {
-                    "title": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
-                    "source": "Business Standard"
+                    "title": "Learn to put Claude AI to work for just $14.97",
+                    "source": "Popular Science"
                 }
             ]
         }
