@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-14T12:25:05.041469",
+    "report_generated_time": "2026-12-15T18:17:04.073960",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.84,
+    "final_score": 3.1,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.97,
+            "normalized_score": 1.7,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 47,
-                    "increase_pct": "46.9%",
-                    "score_contribution": 2.34
+                    "recent_commits": 57,
+                    "increase_pct": "67.6%",
+                    "score_contribution": 3.38
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 492,
-                    "increase_pct": "11.1%",
-                    "score_contribution": 0.55
+                    "recent_commits": 614,
+                    "increase_pct": "34.6%",
+                    "score_contribution": 1.73
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Prime Minister putting British values back on the world stage as he heads to G20 in Miami",
-                    "source": "Www.gov.uk"
+                    "title": "The editors of Girl Reader select: What to do, read, watch and shop",
+                    "source": "Dazed"
                 },
                 {
-                    "title": "Germany\u2019s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
-                    "source": "CleanTechnica"
+                    "title": "How much autonomy should AI systems have? A researcher weighs in",
+                    "source": "Digital Journal"
                 }
             ]
         }

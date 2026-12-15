@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-14T12:25:28.645944",
+    "report_generated_time": "2026-12-15T18:18:12.519936",
     "niche": "Web3 & Decentralized Infrastructure",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 28,
-                    "increase_pct": "-6.7%",
+                    "recent_commits": 25,
+                    "increase_pct": "-7.4%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "XRP Recovery Faces Volume Hurdles Despite Technical Bounces",
-                    "source": "Earthdailyrecord.com"
+                    "title": "Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More - The Hacker News",
+                    "source": "Slashdot.org"
                 },
                 {
-                    "title": "FT Traces $10B in USDT Inflows to Kremlin-Backed A7 Wallets",
-                    "source": "Bitcoinfoundation.org"
+                    "title": "BlackRock Says Ethereum Dominates $331B Market but ETH May Not Benefit",
+                    "source": "Biztoc.com"
                 }
             ]
         }

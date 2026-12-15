@@ -1,29 +1,90 @@
 {
-    "report_generated_time": "2026-12-14T12:25:32.321472",
+    "report_generated_time": "2026-12-15T18:18:25.801107",
     "niche": "Cloud Native & DevOps",
-    "final_score": 3.2,
-    "alert_status": "PRE_TREND_ALERT",
+    "final_score": 7.24,
+    "alert_status": "TRENDING_NOW",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "Janus: Demand-Aware Resource Provisioning with Fine-Grained Admission Control in Microservices",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.21591v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20941v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Structured Comp-UT: Regression-Aware Compositional Unit Tests and Execution-Gated Verification for Repository-Level Software Engineering",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20535v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Remote Procedure Call Accelerator Scheduling for Hyperscale Workloads",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20499v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20339v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Generating Representative Microservice Benchmarks with Palette",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20183v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20123v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Mallorn: Scale-Invariant Causal Performance Modeling of Cloud Microservices",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.17586v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.16739v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Lauberhorn: Bypassing kernel bypass for flexible, ultra-low-overhead RPC",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.14617v2",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
-            "normalized_score": 2.0,
+            "normalized_score": 2.12,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 29,
-                    "increase_pct": "-6.5%",
+                    "recent_commits": 9,
+                    "increase_pct": "-80.0%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 36,
-                    "increase_pct": "80.0%",
-                    "score_contribution": 4.0
+                    "recent_commits": 37,
+                    "increase_pct": "85.0%",
+                    "score_contribution": 4.25
                 }
             ]
         },
@@ -31,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "chunkhound-native 6.3.0a35",
-                    "source": "Pypi.org"
+                    "title": "iOS 27.3 is Out With a New Health App and Siri AI Usage Limits",
+                    "source": "MacRumors"
                 },
                 {
-                    "title": "Five side hustles to make extra cash before Christmas... from wrapping presents to renting out your driveway",
-                    "source": "Dailymail.com"
+                    "title": "The Sonos app alternative with a front surround home theater option is available on the Google Play Store",
+                    "source": "TechRadar"
                 }
             ]
         }
