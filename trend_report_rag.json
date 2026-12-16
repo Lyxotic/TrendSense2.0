@@ -1,22 +1,83 @@
 {
-    "report_generated_time": "2026-12-15T18:17:38.812194",
+    "report_generated_time": "2026-12-16T10:58:32.253016",
     "niche": "RAG & Vector Databases",
-    "final_score": 2.79,
+    "final_score": 6.79,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
+                    "link": "https://arxiv.org/pdf/2612.25038v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24877v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24630v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
+                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
+                    "link": "https://arxiv.org/pdf/2612.23986v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.23682v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.22469v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.22023v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.21865v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Retrieval-Optimal is not Knowledge-Optimal: Disentangled Agentic Search with Confidence Shaping",
+                    "summary": "A breakthrough in teaching AI how to autonomously use external tools like web search, code executors, and databases.",
+                    "link": "https://arxiv.org/pdf/2612.20834v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20534v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
             "normalized_score": 0.83,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 51,
-                    "increase_pct": "-10.5%",
+                    "recent_commits": 47,
+                    "increase_pct": "-24.2%",
                     "score_contribution": 0
                 },
                 {
@@ -37,11 +98,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "tensorust 0.6.0",
+                    "title": "redisvl 0.35.0",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "langchain-autessa added to PyPI",
+                    "title": "metano-agent-sdk 0.11.0",
                     "source": "Pypi.org"
                 }
             ]

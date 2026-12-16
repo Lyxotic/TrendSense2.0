@@ -1,14 +1,38 @@
 {
-    "report_generated_time": "2026-12-15T18:18:25.801107",
+    "report_generated_time": "2026-12-16T10:58:39.926766",
     "niche": "Cloud Native & DevOps",
-    "final_score": 7.24,
-    "alert_status": "TRENDING_NOW",
+    "final_score": 6.86,
+    "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
             "normalized_score": 10,
             "data": [
+                {
+                    "title": "Object-Grounded Evidence Access for LLM-Based Microservice Diagnosis",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24256v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
+                    "summary": "A breakthrough in teaching AI how to autonomously use external tools like web search, code executors, and databases.",
+                    "link": "https://arxiv.org/pdf/2612.24182v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.23904v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Would It Say That About Any System? Swap Tests Expose Generic Credit in LLM Threat-Model Evaluation",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.23106v1",
+                    "published": "Last 7 Days"
+                },
                 {
                     "title": "Janus: Demand-Aware Resource Provisioning with Fine-Grained Admission Control in Microservices",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
@@ -44,47 +68,23 @@
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
                     "link": "https://arxiv.org/pdf/2612.20183v1",
                     "published": "Last 7 Days"
-                },
-                {
-                    "title": "An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.20123v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Mallorn: Scale-Invariant Causal Performance Modeling of Cloud Microservices",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.17586v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.16739v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Lauberhorn: Bypassing kernel bypass for flexible, ultra-low-overhead RPC",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.14617v2",
-                    "published": "Last 7 Days"
                 }
             ]
         },
         "developer": {
-            "normalized_score": 2.12,
+            "normalized_score": 1.04,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 9,
-                    "increase_pct": "-80.0%",
+                    "recent_commits": 1,
+                    "increase_pct": "-98.1%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 37,
-                    "increase_pct": "85.0%",
-                    "score_contribution": 4.25
+                    "recent_commits": 34,
+                    "increase_pct": "41.7%",
+                    "score_contribution": 2.08
                 }
             ]
         },
@@ -92,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "iOS 27.3 is Out With a New Health App and Siri AI Usage Limits",
-                    "source": "MacRumors"
+                    "title": "Trump Said China Will Have \u201cA Very Good Chip Pretty Soon\u201d \u2014 Hygon\u2019s New 3,000W DCU-4G Matches NVIDIA B300\u2019s 288GB HBM3E With 60% Of Its Compute",
+                    "source": "Wccftech"
                 },
                 {
-                    "title": "The Sonos app alternative with a front surround home theater option is available on the Google Play Store",
-                    "source": "TechRadar"
+                    "title": "Bengal mine blast: Rescuers reach 27th level, advance 1.2km as toxic gases, debris hamper efforts to reach 57 miners",
+                    "source": "The Times of India"
                 }
             ]
         }

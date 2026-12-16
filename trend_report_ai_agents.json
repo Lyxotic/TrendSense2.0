@@ -1,17 +1,78 @@
 {
-    "report_generated_time": "2026-12-15T18:17:04.073960",
+    "report_generated_time": "2026-12-16T10:58:27.638802",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 3.1,
+    "final_score": 6.98,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+                    "summary": "A breakthrough in teaching AI how to autonomously use external tools like web search, code executors, and databases.",
+                    "link": "https://arxiv.org/pdf/2612.24920v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24873v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24774v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24761v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24719v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Finite model property for path-shortening modal reduction principles",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24713v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
+                    "link": "https://arxiv.org/pdf/2612.24280v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Bee: Budget-Constrained Execution for Multimodal Agents",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24218v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "CloudFS: An Agent-Native Interface for Cloud Infrastructure Management",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.23711v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.23640v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
-            "normalized_score": 1.7,
+            "normalized_score": 1.37,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +82,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 57,
-                    "increase_pct": "67.6%",
-                    "score_contribution": 3.38
+                    "recent_commits": 53,
+                    "increase_pct": "55.9%",
+                    "score_contribution": 2.79
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 614,
-                    "increase_pct": "34.6%",
-                    "score_contribution": 1.73
+                    "recent_commits": 582,
+                    "increase_pct": "26.2%",
+                    "score_contribution": 1.31
                 }
             ]
         },
@@ -37,12 +98,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "The editors of Girl Reader select: What to do, read, watch and shop",
-                    "source": "Dazed"
+                    "title": "Spain to reopen Madrid-Seville high-speed rail line weeks after deadly crash that killed 69",
+                    "source": "The Times of India"
                 },
                 {
-                    "title": "How much autonomy should AI systems have? A researcher weighs in",
-                    "source": "Digital Journal"
+                    "title": "AI's 'neuralese' problem: When machines start talking in a language humans can't understand",
+                    "source": "The Times of India"
                 }
             ]
         }
