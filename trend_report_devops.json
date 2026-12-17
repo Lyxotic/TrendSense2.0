@@ -1,90 +1,29 @@
 {
-    "report_generated_time": "2026-12-16T10:58:39.926766",
+    "report_generated_time": "2026-12-17T04:39:02.884989",
     "niche": "Cloud Native & DevOps",
-    "final_score": 6.86,
+    "final_score": 3.18,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Object-Grounded Evidence Access for LLM-Based Microservice Diagnosis",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.24256v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
-                    "summary": "A breakthrough in teaching AI how to autonomously use external tools like web search, code executors, and databases.",
-                    "link": "https://arxiv.org/pdf/2612.24182v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.23904v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Would It Say That About Any System? Swap Tests Expose Generic Credit in LLM Threat-Model Evaluation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.23106v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Janus: Demand-Aware Resource Provisioning with Fine-Grained Admission Control in Microservices",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.21591v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.20941v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Structured Comp-UT: Regression-Aware Compositional Unit Tests and Execution-Gated Verification for Repository-Level Software Engineering",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.20535v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Remote Procedure Call Accelerator Scheduling for Hyperscale Workloads",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.20499v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.20339v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Generating Representative Microservice Benchmarks with Palette",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.20183v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 1.04,
+            "normalized_score": 1.94,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 1,
-                    "increase_pct": "-98.1%",
-                    "score_contribution": 0
+                    "recent_commits": 108,
+                    "increase_pct": "47.9%",
+                    "score_contribution": 2.4
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 34,
-                    "increase_pct": "41.7%",
-                    "score_contribution": 2.08
+                    "recent_commits": 35,
+                    "increase_pct": "29.6%",
+                    "score_contribution": 1.48
                 }
             ]
         },
@@ -92,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Trump Said China Will Have \u201cA Very Good Chip Pretty Soon\u201d \u2014 Hygon\u2019s New 3,000W DCU-4G Matches NVIDIA B300\u2019s 288GB HBM3E With 60% Of Its Compute",
-                    "source": "Wccftech"
+                    "title": "Josh Hubbard Makes Mississippi State History With Record Breaking Performance",
+                    "source": "Seccountry.com"
                 },
                 {
-                    "title": "Bengal mine blast: Rescuers reach 27th level, advance 1.2km as toxic gases, debris hamper efforts to reach 57 miners",
-                    "source": "The Times of India"
+                    "title": "livingproof-sim-gazebo 1.2.14",
+                    "source": "Pypi.org"
                 }
             ]
         }
