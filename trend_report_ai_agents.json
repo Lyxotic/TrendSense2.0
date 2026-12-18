@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-17T04:38:34.017868",
+    "report_generated_time": "2026-12-18T03:55:16.732138",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 3.02,
+    "final_score": 2.78,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 1.5,
+            "normalized_score": 0.81,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 60,
-                    "increase_pct": "62.2%",
-                    "score_contribution": 3.11
+                    "recent_commits": 52,
+                    "increase_pct": "26.8%",
+                    "score_contribution": 1.34
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 561,
-                    "increase_pct": "27.8%",
-                    "score_contribution": 1.39
+                    "recent_commits": 532,
+                    "increase_pct": "21.7%",
+                    "score_contribution": 1.09
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Asus Teases 'Next-Generation Graphics Cards' at CES. What Could That Be?",
-                    "source": "PCMag.com"
+                    "title": "\"Trust Into Dark Ages\": Cyberattack Paralyzes Australian Supermarket Giant, Online Shopping Won't Return Until 2027",
+                    "source": "Zerohedge.com"
                 },
                 {
-                    "title": "China held a high-tech military equipment exhibition and scared America (photos)",
-                    "source": "Gossiplankanews.com"
+                    "title": "Trump says Amazon, Microsoft will sign White House AI accord",
+                    "source": "Free Malaysia Today"
                 }
             ]
         }
