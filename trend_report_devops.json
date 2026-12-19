@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-18T03:55:55.905207",
+    "report_generated_time": "2026-12-19T03:51:54.833277",
     "niche": "Cloud Native & DevOps",
-    "final_score": 7.35,
+    "final_score": 7.96,
     "alert_status": "TRENDING_NOW",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -72,19 +72,19 @@
             ]
         },
         "developer": {
-            "normalized_score": 2.43,
+            "normalized_score": 4.18,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 136,
-                    "increase_pct": "97.1%",
-                    "score_contribution": 4.86
+                    "recent_commits": 155,
+                    "increase_pct": "138.5%",
+                    "score_contribution": 6.92
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 28,
-                    "increase_pct": "-6.7%",
-                    "score_contribution": 0
+                    "recent_commits": 36,
+                    "increase_pct": "28.6%",
+                    "score_contribution": 1.43
                 }
             ]
         },
@@ -92,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "TTPnt / Windows Adversary Behavior,Detection & Evasion Framework",
-                    "source": "Seclists.org"
+                    "title": "Texas Tech's Thomas Castellanos Lands Major Court Ruling Amid CFP Forfeit Threat",
+                    "source": "Sports Illustrated"
                 },
                 {
-                    "title": "Kava to be legalised in remote NT region for 12-month trial",
-                    "source": "ABC News (AU)"
+                    "title": "Can two baby bearded dragons live together?",
+                    "source": "Lifesciencesworld.com"
                 }
             ]
         }

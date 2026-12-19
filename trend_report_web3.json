@@ -1,14 +1,75 @@
 {
-    "report_generated_time": "2026-12-18T03:55:24.159447",
+    "report_generated_time": "2026-12-19T03:51:40.652378",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 2.5,
+    "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "A Semantic Taxonomy of Code-Comment Inconsistencies in Smart Contracts",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.28332v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.28331v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.24681v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.22353v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Formal Modeling and Verification of BEEFY, a Protocol for Supporting Light Clients",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.22346v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Measuring Stablecoin Activity Under Hybrid Accounts: Classification, Counting Granularity, and Out-of-Time Stability on Ethereum",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.22128v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.21640v2",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Beyond Cash: Financial Primitives from Signature-Capable Quantum Money",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.21078v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.20305v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Share the Indicators, Not the Victim: Revocably Anonymous CTI Sharing with DACTIE",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.19561v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
             "normalized_score": 0.0,
@@ -16,7 +77,7 @@
                 {
                     "repo_name": "ethereum/go-ethereum",
                     "recent_commits": 13,
-                    "increase_pct": "-55.2%",
+                    "increase_pct": "-40.9%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Solana\u2019s Quantum Resistance Has a Hole: Fees Still Need Classic Crypto",
-                    "source": "Techreport.com"
+                    "title": "kmipkit-agility 1.1.0",
+                    "source": "Pypi.org"
                 },
                 {
-                    "title": "BlackRock Bitcoin ETF Can Now Trade on a Sunday, as a Coinbase Token on Base",
-                    "source": "Dcforecasts.com"
+                    "title": "ach-cli added to PyPI",
+                    "source": "Pypi.org"
                 }
             ]
         }
