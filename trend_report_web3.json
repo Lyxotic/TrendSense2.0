@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-19T03:51:40.652378",
+    "report_generated_time": "2026-12-20T03:39:22.755400",
     "niche": "Web3 & Decentralized Infrastructure",
     "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -76,8 +76,8 @@
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 13,
-                    "increase_pct": "-40.9%",
+                    "recent_commits": 12,
+                    "increase_pct": "-47.8%",
                     "score_contribution": 0
                 },
                 {
@@ -92,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "kmipkit-agility 1.1.0",
-                    "source": "Pypi.org"
+                    "title": "Binance hack: How the biggest crypto heist unfolded \u2014 the mystery firm, North Korea links behind $6.3 billion theft",
+                    "source": "Livemint"
                 },
                 {
-                    "title": "ach-cli added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "The July 2001 TechNet CD That Patched Windows 2000 and Ran Terminal Services Inside Internet Explorer",
+                    "source": "Lockergnome.com"
                 }
             ]
         }

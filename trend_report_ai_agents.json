@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-19T03:50:34.259348",
+    "report_generated_time": "2026-12-20T03:38:32.192142",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 6.75,
+    "final_score": 6.72,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -72,7 +72,7 @@
             ]
         },
         "developer": {
-            "normalized_score": 0.71,
+            "normalized_score": 0.62,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -82,15 +82,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 56,
-                    "increase_pct": "33.3%",
-                    "score_contribution": 1.67
+                    "recent_commits": 59,
+                    "increase_pct": "37.2%",
+                    "score_contribution": 1.86
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 507,
-                    "increase_pct": "9.5%",
-                    "score_contribution": 0.48
+                    "recent_commits": 496,
+                    "increase_pct": "0.0%",
+                    "score_contribution": 0
                 }
             ]
         },
@@ -98,12 +98,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Show HN: Turn company domains into hiring signals from public ATS feeds",
-                    "source": "Apify.com"
+                    "title": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI - Newsweek",
+                    "source": "Newsweek"
                 },
                 {
-                    "title": "India\u2019s energy equation for 2027: less dependence, greater resilience",
-                    "source": "Livemint"
+                    "title": "2027 Will Be A Demarcation Line For Humanity",
+                    "source": "Zerohedge.com"
                 }
             ]
         }
