@@ -1,83 +1,22 @@
 {
-    "report_generated_time": "2026-12-20T03:39:05.539293",
+    "report_generated_time": "2026-12-21T03:56:13.349096",
     "niche": "RAG & Vector Databases",
-    "final_score": 6.79,
+    "final_score": 2.79,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.28510v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.27692v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.27538v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
-                    "summary": "Focuses on 'Chain-of-Thought' for agents, allowing them to plan their actions and self-correct errors before responding.",
-                    "link": "https://arxiv.org/pdf/2612.27440v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Alambic: Open Medical Rerankers",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.26959v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.26796v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.26285v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "A Composable Graph Index for Hybrid Vector Search",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.25910v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-                    "summary": "Focuses on 'Chain-of-Thought' for agents, allowing them to plan their actions and self-correct errors before responding.",
-                    "link": "https://arxiv.org/pdf/2612.25837v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.25581v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
             "normalized_score": 0.83,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 28,
-                    "increase_pct": "-52.5%",
+                    "recent_commits": 32,
+                    "increase_pct": "-42.9%",
                     "score_contribution": 0
                 },
                 {
@@ -98,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "langchain-ignav 0.1.0",
+                    "title": "langchain-oliviadb 0.6.1",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "langchain-ignav added to PyPI",
+                    "title": "odin-si-compute added to PyPI",
                     "source": "Pypi.org"
                 }
             ]
