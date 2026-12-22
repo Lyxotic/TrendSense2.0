@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-21T03:57:21.002632",
+    "report_generated_time": "2026-12-22T05:32:10.605716",
     "niche": "Cloud Native & DevOps",
-    "final_score": 4.5,
+    "final_score": 4.25,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,19 +11,19 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 5.71,
+            "normalized_score": 5.0,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 158,
-                    "increase_pct": "229.2%",
+                    "recent_commits": 170,
+                    "increase_pct": "385.7%",
                     "score_contribution": 10.0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 36,
-                    "increase_pct": "28.6%",
-                    "score_contribution": 1.43
+                    "recent_commits": 25,
+                    "increase_pct": "-28.6%",
+                    "score_contribution": 0
                 }
             ]
         },
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Hornets fail to close out Trail Blazers, fall in overtime 119-108",
-                    "source": "USA Today"
+                    "title": "Best Cincinnati Reds first basemen of all time: No. 9 Lee May",
+                    "source": "Roundtable.io"
                 },
                 {
-                    "title": "llama-index-tools-everyinfra 0.1.1",
-                    "source": "Pypi.org"
+                    "title": "Show HN: PDForge \u2013 an offline PDF editor for Windows (no cloud, no subscription)",
+                    "source": "Nexforgelabs.co.in"
                 }
             ]
         }
