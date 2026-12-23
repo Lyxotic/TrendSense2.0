@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-22T05:32:10.605716",
+    "report_generated_time": "2026-12-23T04:46:59.983585",
     "niche": "Cloud Native & DevOps",
     "final_score": 4.25,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,14 +15,14 @@
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 170,
-                    "increase_pct": "385.7%",
+                    "recent_commits": 182,
+                    "increase_pct": "857.9%",
                     "score_contribution": 10.0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 25,
-                    "increase_pct": "-28.6%",
+                    "recent_commits": 17,
+                    "increase_pct": "-51.4%",
                     "score_contribution": 0
                 }
             ]
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Best Cincinnati Reds first basemen of all time: No. 9 Lee May",
-                    "source": "Roundtable.io"
+                    "title": "jepa-gramreg added to PyPI",
+                    "source": "Pypi.org"
                 },
                 {
-                    "title": "Show HN: PDForge \u2013 an offline PDF editor for Windows (no cloud, no subscription)",
-                    "source": "Nexforgelabs.co.in"
+                    "title": "matryoshka-re added to PyPI",
+                    "source": "Pypi.org"
                 }
             ]
         }

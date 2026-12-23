@@ -1,89 +1,28 @@
 {
-    "report_generated_time": "2026-12-22T05:31:32.725387",
+    "report_generated_time": "2026-12-23T04:46:37.205373",
     "niche": "RAG & Vector Databases",
-    "final_score": 7.67,
-    "alert_status": "TRENDING_NOW",
+    "final_score": 3.67,
+    "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.32962v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.32148v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.31845v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.31743v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.30830v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
-                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
-                    "link": "https://arxiv.org/pdf/2612.30548v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.30341v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.30111v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.30020v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.29987v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
             "normalized_score": 3.33,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 32,
-                    "increase_pct": "-40.7%",
+                    "recent_commits": 33,
+                    "increase_pct": "-31.2%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "qdrant/qdrant",
-                    "recent_commits": 274,
-                    "increase_pct": "27400.0%",
+                    "recent_commits": 271,
+                    "increase_pct": "8933.3%",
                     "score_contribution": 10.0
                 },
                 {
@@ -98,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "elitesql 0.2.0b6",
+                    "title": "paxiom-x402-guard 0.9.5",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "sector-ai 2.7.0",
+                    "title": "accordant-agents added to PyPI",
                     "source": "Pypi.org"
                 }
             ]
