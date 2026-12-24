@@ -1,28 +1,89 @@
 {
-    "report_generated_time": "2026-12-23T04:46:59.983585",
+    "report_generated_time": "2026-12-24T04:52:22.611501",
     "niche": "Cloud Native & DevOps",
-    "final_score": 4.25,
+    "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.36498v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.35342v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "AgentENV: Scaling Execution Environments for AI Agents",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.35218v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "The Code-Freeze Rush in Kubernetes",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.34971v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Engagement, Affect, and Governance Debt in Rust Request for Comments",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.34876v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "C-PCP: Correlation-Aware Proportional Critical Path Scheduling for Input-Sensitive Serverless Workflows",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.34132v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "QFEA-Bench: Benchmarking LLM-Based Agents on Repo-Level Quantum Feature Implementation",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.33073v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Beyond the Best Available Cause: Calibrated Verification and Triage under Hypothesis-Space Inadequacy",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.32544v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "EMS: an entropy microservice management system for attested multi-source randomness",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.31758v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction",
+                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
+                    "link": "https://arxiv.org/pdf/2612.30905v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
-            "normalized_score": 5.0,
+            "normalized_score": 0.0,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 182,
-                    "increase_pct": "857.9%",
-                    "score_contribution": 10.0
+                    "recent_commits": 100,
+                    "increase_pct": "-15.3%",
+                    "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
-                    "recent_commits": 17,
-                    "increase_pct": "-51.4%",
+                    "recent_commits": 11,
+                    "increase_pct": "-68.6%",
                     "score_contribution": 0
                 }
             ]
@@ -31,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "jepa-gramreg added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "CFB Analyst Rips Jeremiah Smith\u2019s Heisman Win Over Miami\u2019s Darian Mensah",
+                    "source": "Heavy.com"
                 },
                 {
-                    "title": "matryoshka-re added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+                    "source": "Github.com"
                 }
             ]
         }

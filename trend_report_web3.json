@@ -1,23 +1,84 @@
 {
-    "report_generated_time": "2026-12-23T04:46:55.825946",
+    "report_generated_time": "2026-12-24T04:52:05.273830",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 2.57,
-    "alert_status": "PRE_TREND_ALERT",
+    "final_score": 7.01,
+    "alert_status": "TRENDING_NOW",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.38960v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.37956v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.37242v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Quantum Bitcoin: Quantum Work with Classical Verification",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.36291v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.35465v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "VIPER: Scalable Volume Tracking for Economic Safety and Accountability",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.33652v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "SyntZoo: Synthesis Benchmarks from the Wild",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.33397v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Multiplayer Lotteries Without Advanced Cryptography",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.32948v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Who Should Deliver? Delivery Governance and Blockchain Adoption in a Restaurant-Platform Supply Chain",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.32533v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "NEAT: A Decentralized High-Performance Cross-Chain Bridge",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.32360v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
-            "normalized_score": 0.2,
+            "normalized_score": 1.47,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
                     "recent_commits": 27,
-                    "increase_pct": "8.0%",
-                    "score_contribution": 0.4
+                    "increase_pct": "58.8%",
+                    "score_contribution": 2.94
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -31,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Taiwan Mobile taps Systex, Liminal to build institutional virtual asset custody solutions for banks",
-                    "source": "Digitimes"
+                    "title": "Ecuador Stablecoin Regulation Passes 84-61 Without a 100% Reserve Rule",
+                    "source": "Dcforecasts.com"
                 },
                 {
-                    "title": "lumibot 4.6.138",
-                    "source": "Pypi.org"
+                    "title": "Louis-Philippe V\u00e9ronneau: Debian Clojure Team 2026 Sprint Report",
+                    "source": "Veronneau.org"
                 }
             ]
         }

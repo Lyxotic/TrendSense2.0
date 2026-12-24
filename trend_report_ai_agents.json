@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-23T04:46:16.875874",
+    "report_generated_time": "2026-12-24T04:51:42.189585",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.64,
+    "final_score": 2.65,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.4,
+            "normalized_score": 0.44,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 67,
-                    "increase_pct": "24.1%",
-                    "score_contribution": 1.2
+                    "recent_commits": 66,
+                    "increase_pct": "10.0%",
+                    "score_contribution": 0.5
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 562,
-                    "increase_pct": "-6.0%",
-                    "score_contribution": 0
+                    "recent_commits": 654,
+                    "increase_pct": "16.4%",
+                    "score_contribution": 0.82
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Microsoft boss warns AI could leave businesses facing a never-ending bill to keep hackers at bay",
-                    "source": "Dailymail.com"
+                    "title": "Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian startups",
+                    "source": "The Times of India"
                 },
                 {
-                    "title": "OpenAI Agents Hosted a Virtual Wedding, Made a Language Called Their \u2018Daughter\u2019",
-                    "source": "PCMag.com"
+                    "title": "Anthropic's AI safety controls may fail to detect rogue agents, study finds",
+                    "source": "Business Standard"
                 }
             ]
         }
