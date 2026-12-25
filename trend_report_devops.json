@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-24T04:52:22.611501",
+    "report_generated_time": "2026-12-25T04:39:14.344253",
     "niche": "Cloud Native & DevOps",
     "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -10,9 +10,15 @@
             "normalized_score": 10,
             "data": [
                 {
+                    "title": "Magnet: Cache-Aware Push&Pull Scheduling for Serverless Inference Services",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.39965v1",
+                    "published": "Last 7 Days"
+                },
+                {
                     "title": "SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving",
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.36498v1",
+                    "link": "https://arxiv.org/pdf/2612.36498v2",
                     "published": "Last 7 Days"
                 },
                 {
@@ -62,12 +68,6 @@
                     "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
                     "link": "https://arxiv.org/pdf/2612.31758v1",
                     "published": "Last 7 Days"
-                },
-                {
-                    "title": "HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction",
-                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
-                    "link": "https://arxiv.org/pdf/2612.30905v1",
-                    "published": "Last 7 Days"
                 }
             ]
         },
@@ -76,14 +76,14 @@
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 100,
-                    "increase_pct": "-15.3%",
+                    "recent_commits": 74,
+                    "increase_pct": "-50.0%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
                     "recent_commits": 11,
-                    "increase_pct": "-68.6%",
+                    "increase_pct": "-60.7%",
                     "score_contribution": 0
                 }
             ]
@@ -92,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "CFB Analyst Rips Jeremiah Smith\u2019s Heisman Win Over Miami\u2019s Darian Mensah",
-                    "source": "Heavy.com"
+                    "title": "Baltimore Orioles Top 30 Prospects: No. 9, Wehiwa Aloy",
+                    "source": "Roundtable.io"
                 },
                 {
-                    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-                    "source": "Github.com"
+                    "title": "Atlanta Braves Top 30 Prospects: No. 9, John Gil",
+                    "source": "Roundtable.io"
                 }
             ]
         }

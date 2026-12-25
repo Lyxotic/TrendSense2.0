@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-24T04:51:48.576543",
+    "report_generated_time": "2026-12-25T04:38:34.950098",
     "niche": "RAG & Vector Databases",
     "final_score": 3.67,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 35,
-                    "increase_pct": "-12.5%",
+                    "recent_commits": 28,
+                    "increase_pct": "-22.2%",
                     "score_contribution": 0
                 },
                 {
@@ -37,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "aaep-langchain-producer 1.1.0",
+                    "title": "vsl-langchain 0.4.0",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "langchain-claude-code-mimir 0.1.6",
+                    "title": "recensio added to PyPI",
                     "source": "Pypi.org"
                 }
             ]

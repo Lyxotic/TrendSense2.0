@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-24T04:51:42.189585",
+    "report_generated_time": "2026-12-25T04:38:29.578406",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.65,
+    "final_score": 2.86,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.44,
+            "normalized_score": 1.04,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 66,
-                    "increase_pct": "10.0%",
-                    "score_contribution": 0.5
+                    "recent_commits": 68,
+                    "increase_pct": "30.8%",
+                    "score_contribution": 1.54
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 654,
-                    "increase_pct": "16.4%",
-                    "score_contribution": 0.82
+                    "recent_commits": 697,
+                    "increase_pct": "31.8%",
+                    "score_contribution": 1.59
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian startups",
-                    "source": "The Times of India"
+                    "title": "From factories to banks, AI fuels a wave of cyberattacks on India Inc in 2026",
+                    "source": "Moneycontrol"
                 },
                 {
-                    "title": "Anthropic's AI safety controls may fail to detect rogue agents, study finds",
-                    "source": "Business Standard"
+                    "title": "Apple releases security update for new and older iPhones, iPads and Macs; here's how to download iOS 27.3.1",
+                    "source": "The Times of India"
                 }
             ]
         }
