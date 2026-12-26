@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-25T04:39:02.328215",
+    "report_generated_time": "2026-12-26T04:34:28.592793",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 3.24,
+    "final_score": 3.17,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 2.12,
+            "normalized_score": 1.92,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 24,
-                    "increase_pct": "84.6%",
-                    "score_contribution": 4.23
+                    "recent_commits": 23,
+                    "increase_pct": "76.9%",
+                    "score_contribution": 3.85
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "totalreclaw-core 2.9.0rc5",
+                    "title": "tiny-crypto-python 3.0.1",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-                    "source": "Cointelegraph"
+                    "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+                    "source": "Fox News"
                 }
             ]
         }
