@@ -1,83 +1,22 @@
 {
-    "report_generated_time": "2026-12-26T04:34:45.980697",
+    "report_generated_time": "2026-12-27T04:19:07.987221",
     "niche": "Cloud Native & DevOps",
-    "final_score": 6.5,
+    "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Magnet: Cache-Aware Push&Pull Scheduling for Serverless Inference Services",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.39965v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.36498v2",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.35342v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "AgentENV: Scaling Execution Environments for AI Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.35218v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "The Code-Freeze Rush in Kubernetes",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.34971v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Engagement, Affect, and Governance Debt in Rust Request for Comments",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.34876v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "C-PCP: Correlation-Aware Proportional Critical Path Scheduling for Input-Sensitive Serverless Workflows",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.34132v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "QFEA-Bench: Benchmarking LLM-Based Agents on Repo-Level Quantum Feature Implementation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.33073v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Beyond the Best Available Cause: Calibrated Verification and Triage under Hypothesis-Space Inadequacy",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.32544v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "EMS: an entropy microservice management system for attested multi-source randomness",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.31758v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
             "normalized_score": 0.0,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 59,
-                    "increase_pct": "-62.7%",
+                    "recent_commits": 52,
+                    "increase_pct": "-68.5%",
                     "score_contribution": 0
                 },
                 {
@@ -92,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
-                    "source": "NBCSports.com"
+                    "title": "Georgia Bulldogs Look to Avoid Disturbing Trend vs. BYU Cougars",
+                    "source": "Heavy.com"
                 },
                 {
-                    "title": "air-rs 2.1.0",
-                    "source": "Pypi.org"
+                    "title": "Can Christians handle snakes?",
+                    "source": "Lifesciencesworld.com"
                 }
             ]
         }

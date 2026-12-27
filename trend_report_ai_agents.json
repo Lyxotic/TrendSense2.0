@@ -1,78 +1,17 @@
 {
-    "report_generated_time": "2026-12-26T04:34:19.473740",
+    "report_generated_time": "2026-12-27T04:17:40.736883",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 6.65,
+    "final_score": 2.64,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
-                    "link": "https://arxiv.org/pdf/2612.41435v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.41408v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.41317v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.41280v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.41217v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.41096v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.41084v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Personal AI Agents in Ride-Hailing Markets: Alignment, Autonomy, and the Price of Anarchy",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.41029v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.40764v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Authorization-Preserving Context for AI Agents",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.40743v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
-            "normalized_score": 0.43,
+            "normalized_score": 0.39,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -82,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 55,
-                    "increase_pct": "-1.8%",
+                    "recent_commits": 58,
+                    "increase_pct": "-1.7%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 638,
-                    "increase_pct": "25.6%",
-                    "score_contribution": 1.28
+                    "recent_commits": 611,
+                    "increase_pct": "23.2%",
+                    "score_contribution": 1.16
                 }
             ]
         },
@@ -98,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Show HN: Quarry \u2013 an open-source native database client with an AI helper",
-                    "source": "Github.com"
+                    "title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
+                    "source": "Mashable"
                 },
                 {
-                    "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
-                    "source": "BusinessLine"
+                    "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
+                    "source": "Github.com"
                 }
             ]
         }

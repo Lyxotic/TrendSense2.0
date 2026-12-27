@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-26T04:34:28.592793",
+    "report_generated_time": "2026-12-27T04:18:34.044505",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 3.17,
+    "final_score": 3.3,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,13 +11,13 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 1.92,
+            "normalized_score": 2.29,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
                     "recent_commits": 23,
-                    "increase_pct": "76.9%",
-                    "score_contribution": 3.85
+                    "increase_pct": "91.7%",
+                    "score_contribution": 4.58
                 },
                 {
                     "repo_name": "solana-labs/solana",
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "tiny-crypto-python 3.0.1",
-                    "source": "Pypi.org"
+                    "title": "Coinbase \u2018exploited\u2019, \u2018$86 million\u2019 siphoned off, but chief says 'small amount' taken: Here's what happened",
+                    "source": "Livemint"
                 },
                 {
-                    "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
-                    "source": "Fox News"
+                    "title": "pqproof 0.17.0",
+                    "source": "Pypi.org"
                 }
             ]
         }
