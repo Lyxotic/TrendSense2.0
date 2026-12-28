@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-27T04:17:40.736883",
+    "report_generated_time": "2026-12-28T04:46:15.721981",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.64,
+    "final_score": 2.61,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.39,
+            "normalized_score": 0.31,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 58,
-                    "increase_pct": "-1.7%",
+                    "recent_commits": 60,
+                    "increase_pct": "-6.2%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 611,
-                    "increase_pct": "23.2%",
-                    "score_contribution": 1.16
+                    "recent_commits": 630,
+                    "increase_pct": "18.9%",
+                    "score_contribution": 0.94
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
-                    "source": "Mashable"
+                    "title": "Top 10 Online Marketing Activities For Businesses In Dubai - Dubai Blog",
+                    "source": "Dubaicityguide.com"
                 },
                 {
-                    "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
-                    "source": "Github.com"
+                    "title": "Envision Energy Deepens Cambodia Engagement to Advance Future Energy Systems in Southeast Asia",
+                    "source": "Antaranews.com"
                 }
             ]
         }

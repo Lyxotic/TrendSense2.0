@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-27T04:18:00.839512",
+    "report_generated_time": "2026-12-28T04:46:36.200636",
     "niche": "RAG & Vector Databases",
     "final_score": 3.67,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 26,
-                    "increase_pct": "-10.3%",
+                    "recent_commits": 23,
+                    "increase_pct": "-28.1%",
                     "score_contribution": 0
                 },
                 {
@@ -37,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "langchain-fileverity 0.1.0",
+                    "title": "langchain-x402-cleanweb 0.2.2",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "langchain-kookabox added to PyPI",
+                    "title": "autessa-rag 0.4.1",
                     "source": "Pypi.org"
                 }
             ]
