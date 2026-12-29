@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-28T04:46:36.200636",
+    "report_generated_time": "2026-12-29T05:54:44.930529",
     "niche": "RAG & Vector Databases",
-    "final_score": 3.67,
+    "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,19 +11,19 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 3.33,
+            "normalized_score": 0.0,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 23,
-                    "increase_pct": "-28.1%",
+                    "recent_commits": 13,
+                    "increase_pct": "-59.4%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "qdrant/qdrant",
-                    "recent_commits": 271,
-                    "increase_pct": "8933.3%",
-                    "score_contribution": 10.0
+                    "recent_commits": 0,
+                    "increase_pct": "-100.0%",
+                    "score_contribution": 0
                 },
                 {
                     "repo_name": "chroma-core/chroma",
@@ -37,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "langchain-x402-cleanweb 0.2.2",
+                    "title": "keel-sdk 0.7.1",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "autessa-rag 0.4.1",
+                    "title": "quantset 0.2.1",
                     "source": "Pypi.org"
                 }
             ]
