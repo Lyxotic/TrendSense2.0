@@ -1,7 +1,7 @@
 {
-    "report_generated_time": "2026-12-29T05:54:24.014516",
+    "report_generated_time": "2026-12-30T04:54:48.868795",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.6,
+    "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
@@ -11,7 +11,7 @@
             "data": []
         },
         "developer": {
-            "normalized_score": 0.28,
+            "normalized_score": 0.0,
             "data": [
                 {
                     "repo_name": "microsoft/autogen",
@@ -21,15 +21,15 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 43,
-                    "increase_pct": "-36.8%",
+                    "recent_commits": 34,
+                    "increase_pct": "-49.3%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 536,
-                    "increase_pct": "16.8%",
-                    "score_contribution": 0.84
+                    "recent_commits": 383,
+                    "increase_pct": "-32.9%",
+                    "score_contribution": 0
                 }
             ]
         },
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "AdExchanger\u2019s Top 10 Guest Columns Of 2026: The Year Of Agentic AI Hot Takes",
-                    "source": "AdExchanger"
+                    "title": "Tech Development at Toyota: Batteries & Powertrains",
+                    "source": "CleanTechnica"
                 },
                 {
-                    "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
-                    "source": "Help Net Security"
+                    "title": "delta-trace-db-disk added to PyPI",
+                    "source": "Pypi.org"
                 }
             ]
         }

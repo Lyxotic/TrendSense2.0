@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-29T05:55:09.134797",
+    "report_generated_time": "2026-12-30T04:55:41.016157",
     "niche": "Cloud Native & DevOps",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 41,
-                    "increase_pct": "-77.1%",
+                    "recent_commits": 32,
+                    "increase_pct": "-82.9%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "xrack 0.16.0",
+                    "title": "axon-nn added to PyPI",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "lidar-imu-calib 0.1.0",
-                    "source": "Pypi.org"
+                    "title": "Miami Poaching Rising LSU Front Office Star",
+                    "source": "Heavy.com"
                 }
             ]
         }
