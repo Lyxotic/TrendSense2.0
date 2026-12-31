@@ -1,83 +1,22 @@
 {
-    "report_generated_time": "2026-12-30T04:55:04.092845",
+    "report_generated_time": "2026-12-31T04:58:59.946773",
     "niche": "RAG & Vector Databases",
-    "final_score": 6.5,
+    "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 10,
-            "data": [
-                {
-                    "title": "The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.46721v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "CHCVis: An Interactive Visual Analytics System for Multi-Source Cultural Heritage Cross-Validation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.45755v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.45556v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.45247v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.44789v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.44536v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.44477v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.43880v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.42876v1",
-                    "published": "Last 7 Days"
-                },
-                {
-                    "title": "The Shape of Robustness: Understanding and Mitigating Corpus Poisoning Through Embedding Geometry",
-                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
-                    "link": "https://arxiv.org/pdf/2612.42831v1",
-                    "published": "Last 7 Days"
-                }
-            ]
+            "normalized_score": 0,
+            "data": []
         },
         "developer": {
             "normalized_score": 0.0,
             "data": [
                 {
                     "repo_name": "langchain-ai/langchain",
-                    "recent_commits": 11,
-                    "increase_pct": "-66.7%",
+                    "recent_commits": 9,
+                    "increase_pct": "-74.3%",
                     "score_contribution": 0
                 },
                 {
@@ -98,11 +37,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "tokenrhythm-jev-router added to PyPI",
+                    "title": "lever-secondbrain added to PyPI",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "aurion 0.2.0",
+                    "title": "kyvvu-langchain 2.1.1",
                     "source": "Pypi.org"
                 }
             ]

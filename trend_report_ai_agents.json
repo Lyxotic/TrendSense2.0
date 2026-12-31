@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-30T04:54:48.868795",
+    "report_generated_time": "2026-12-31T04:58:54.834509",
     "niche": "AI Agents & Multi-Agent Systems",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -21,14 +21,14 @@
                 },
                 {
                     "repo_name": "crewAIInc/crewAI",
-                    "recent_commits": 34,
-                    "increase_pct": "-49.3%",
+                    "recent_commits": 20,
+                    "increase_pct": "-69.7%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 383,
-                    "increase_pct": "-32.9%",
+                    "recent_commits": 257,
+                    "increase_pct": "-60.8%",
                     "score_contribution": 0
                 }
             ]
@@ -37,12 +37,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Tech Development at Toyota: Batteries & Powertrains",
-                    "source": "CleanTechnica"
+                    "title": "UK Recruiter Reed Watches Graduate Job Listings Drop From 180,000 to 40,000 as AI Eats Entry-Level Work",
+                    "source": "Lockergnome.com"
                 },
                 {
-                    "title": "delta-trace-db-disk added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+                    "source": "Economictimes.com"
                 }
             ]
         }
