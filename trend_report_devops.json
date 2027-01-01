@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-31T04:59:22.868014",
+    "report_generated_time": "2027-01-01T05:21:34.568889",
     "niche": "Cloud Native & DevOps",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -15,8 +15,8 @@
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 26,
-                    "increase_pct": "-75.0%",
+                    "recent_commits": 21,
+                    "increase_pct": "-72.7%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "hep-root 0.8.1",
-                    "source": "Pypi.org"
+                    "title": "What is a group of bluebirds called?",
+                    "source": "Lifesciencesworld.com"
                 },
                 {
-                    "title": "Western Michigan Hiring Ex-Harbaugh Michigan Assistant",
-                    "source": "Heavy.com"
+                    "title": "pulumi-pulumiservice 1.13.0a1798693783",
+                    "source": "Pypi.org"
                 }
             ]
         }

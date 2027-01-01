@@ -1,5 +1,5 @@
 {
-    "report_generated_time": "2026-12-31T04:59:03.436230",
+    "report_generated_time": "2027-01-01T05:21:01.465622",
     "niche": "Web3 & Decentralized Infrastructure",
     "final_score": 2.5,
     "alert_status": "PRE_TREND_ALERT",
@@ -16,7 +16,7 @@
                 {
                     "repo_name": "ethereum/go-ethereum",
                     "recent_commits": 5,
-                    "increase_pct": "-81.5%",
+                    "increase_pct": "-79.2%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +31,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Why Korea Blocked Naver\u2019s Takeover of 13-Million-User Upbit Exchange",
-                    "source": "Dcforecasts.com"
+                    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+                    "source": "Cointelegraph"
                 },
                 {
-                    "title": "pm3py added to PyPI",
-                    "source": "Pypi.org"
+                    "title": "7 leftist values to look out for in \u2018altruistic\u2019 billionaires",
+                    "source": "Americanthinker.com"
                 }
             ]
         }
