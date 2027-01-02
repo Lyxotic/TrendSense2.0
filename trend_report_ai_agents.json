@@ -1,14 +1,75 @@
 {
-    "report_generated_time": "2027-01-01T05:20:23.008173",
+    "report_generated_time": "2027-01-02T04:49:52.518484",
     "niche": "AI Agents & Multi-Agent Systems",
-    "final_score": 2.5,
+    "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in AI Agents & Multi-Agent Systems is underway.",
     "human_summary": "Developers and researchers are actively expanding the AI Agents & Multi-Agent Systems ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.51150v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.51111v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.51073v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Peacodec: Automatic Compressor Discovery with AI",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.51042v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Capabilities and limits of AI agents in optical research",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50918v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50913v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Reusable skills for EEG analysis with AI agents",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50781v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+                    "summary": "This research explores how multiple specialized AI agents can work together to solve problems that are too complex for a single model.",
+                    "link": "https://arxiv.org/pdf/2612.50755v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50677v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "The Analyst | XPS: a program for the analysis of X-ray photoelectron spectra by people and AI agents",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50572v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
             "normalized_score": 0.0,
@@ -22,13 +83,13 @@
                 {
                     "repo_name": "crewAIInc/crewAI",
                     "recent_commits": 17,
-                    "increase_pct": "-75.0%",
+                    "increase_pct": "-69.1%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "pydantic/pydantic-ai",
-                    "recent_commits": 156,
-                    "increase_pct": "-77.6%",
+                    "recent_commits": 180,
+                    "increase_pct": "-71.7%",
                     "score_contribution": 0
                 }
             ]
@@ -37,12 +98,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Anthropic CEO Dario Amodei shares his New Year 'resolution' for the company; says: Even if it slows down AI model development, we are moving our best employees to ...",
-                    "source": "The Times of India"
+                    "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+                    "source": "BusinessLine"
                 },
                 {
-                    "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
-                    "source": "Biztoc.com"
+                    "title": "Secrets of seasonal shifts revealed using AI \u2013 Aboriginal intelligence",
+                    "source": "ABC News (AU)"
                 }
             ]
         }

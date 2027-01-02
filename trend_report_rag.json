@@ -1,14 +1,75 @@
 {
-    "report_generated_time": "2027-01-01T05:20:58.399809",
+    "report_generated_time": "2027-01-02T04:49:57.622414",
     "niche": "RAG & Vector Databases",
-    "final_score": 2.5,
+    "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in RAG & Vector Databases is underway.",
     "human_summary": "Developers and researchers are actively expanding the RAG & Vector Databases ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "RAGossip: Inferring Document Membership in RAG through Target Fact Recovery",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50902v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Private Vector Search for Cloud-Native Databases",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50804v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50801v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+                    "summary": "Focuses on 'Chain-of-Thought' for agents, allowing them to plan their actions and self-correct errors before responding.",
+                    "link": "https://arxiv.org/pdf/2612.50090v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.49805v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.49484v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "AI Agents for Chemical Process Safety: Incident and Enforcement Analysis",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.49463v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.48742v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.48712v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.48158v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
             "normalized_score": 0.0,
@@ -16,7 +77,7 @@
                 {
                     "repo_name": "langchain-ai/langchain",
                     "recent_commits": 9,
-                    "increase_pct": "-65.4%",
+                    "increase_pct": "-64.0%",
                     "score_contribution": 0
                 },
                 {
@@ -37,11 +98,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "fi-instrumentation-langchain-core 0.0.1",
+                    "title": "uipath-langchain 0.22.74",
                     "source": "Pypi.org"
                 },
                 {
-                    "title": "fi-instrumentation-langchain-core added to PyPI",
+                    "title": "langchain-compatify 0.1.1",
                     "source": "Pypi.org"
                 }
             ]

@@ -1,28 +1,89 @@
 {
-    "report_generated_time": "2027-01-01T05:21:34.568889",
+    "report_generated_time": "2027-01-02T04:50:05.279537",
     "niche": "Cloud Native & DevOps",
-    "final_score": 2.5,
+    "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Cloud Native & DevOps is underway.",
     "human_summary": "Developers and researchers are actively expanding the Cloud Native & DevOps ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "Private Vector Search for Cloud-Native Databases",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50804v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.48987v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Return on Technology: A TOGAF-Aligned Reference Architecture for AI-Enabled Digital Twins and Green Energy-as-a-Service",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.47982v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Version Fencing and Cost Bounds for Long-Lived Connection Migration Under Topology Churn",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.47554v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.47152v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "MIST: A Trace-Driven Tool for Multi-Service REST API Testing with Trace Shape Oracles",
+                    "summary": "A breakthrough in teaching AI how to autonomously use external tools like web search, code executors, and databases.",
+                    "link": "https://arxiv.org/pdf/2612.45526v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Do We Need All the Logs? Trace-Guided Pruning for Scalable Microservice Root Cause Analysis",
+                    "summary": "Presents a new method for AI agents to navigate and interact with complex website interfaces and desktop software.",
+                    "link": "https://arxiv.org/pdf/2612.45127v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.44333v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.44181v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Microservice Graph Completion via GPU-Accelerated Sparse Tensor Factorization",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.43731v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
             "normalized_score": 0.0,
             "data": [
                 {
                     "repo_name": "kubernetes/kubernetes",
-                    "recent_commits": 21,
-                    "increase_pct": "-72.7%",
+                    "recent_commits": 16,
+                    "increase_pct": "-73.3%",
                     "score_contribution": 0
                 },
                 {
                     "repo_name": "docker/compose",
                     "recent_commits": 0,
-                    "increase_pct": "-100.0%",
+                    "increase_pct": "0.0%",
                     "score_contribution": 0
                 }
             ]
@@ -31,11 +92,11 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "What is a group of bluebirds called?",
-                    "source": "Lifesciencesworld.com"
+                    "title": "deity-informant 0.112.0",
+                    "source": "Pypi.org"
                 },
                 {
-                    "title": "pulumi-pulumiservice 1.13.0a1798693783",
+                    "title": "streamlit-nightly 1.69.1.dev20261231",
                     "source": "Pypi.org"
                 }
             ]

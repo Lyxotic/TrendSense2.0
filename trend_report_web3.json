@@ -1,22 +1,83 @@
 {
-    "report_generated_time": "2027-01-01T05:21:01.465622",
+    "report_generated_time": "2027-01-02T04:50:00.747569",
     "niche": "Web3 & Decentralized Infrastructure",
-    "final_score": 2.5,
+    "final_score": 6.5,
     "alert_status": "PRE_TREND_ALERT",
     "alert_message": "Topic is showing momentum. The shift in Web3 & Decentralized Infrastructure is underway.",
     "human_summary": "Developers and researchers are actively expanding the Web3 & Decentralized Infrastructure ecosystem. Keep an eye on the latest framework updates and academic publications.",
     "signals": {
         "academic": {
-            "normalized_score": 0,
-            "data": []
+            "normalized_score": 10,
+            "data": [
+                {
+                    "title": "Why Satoshi was a GPU miner",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.50696v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.47003v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.46375v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.46232v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "SoK: Economics for Decentralization",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.45046v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "One Test is Enough: Blockchain-Enabled Trustworthy Distributed Computing",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.44604v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Strategic Interventions in Metric-Based Voting",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.44401v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.44375v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.44320v1",
+                    "published": "Last 7 Days"
+                },
+                {
+                    "title": "Inside Job: Stake Concentration and Validator-Associated Extraction on Solana",
+                    "summary": "An important advancement in open-source framework logic that improves the reliability and efficiency of AI-driven automation.",
+                    "link": "https://arxiv.org/pdf/2612.43375v1",
+                    "published": "Last 7 Days"
+                }
+            ]
         },
         "developer": {
             "normalized_score": 0.0,
             "data": [
                 {
                     "repo_name": "ethereum/go-ethereum",
-                    "recent_commits": 5,
-                    "increase_pct": "-79.2%",
+                    "recent_commits": 6,
+                    "increase_pct": "-73.9%",
                     "score_contribution": 0
                 },
                 {
@@ -31,12 +92,12 @@
             "normalized_score": 10.0,
             "data": [
                 {
-                    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-                    "source": "Cointelegraph"
+                    "title": "How Did Seven Pools Find a New Bitcoin Block Every Three Minutes?",
+                    "source": "Dcforecasts.com"
                 },
                 {
-                    "title": "7 leftist values to look out for in \u2018altruistic\u2019 billionaires",
-                    "source": "Americanthinker.com"
+                    "title": "US seizes $475 million in Iran-linked cryptocurrency; funds to go to attack victims",
+                    "source": "BusinessLine"
                 }
             ]
         }
